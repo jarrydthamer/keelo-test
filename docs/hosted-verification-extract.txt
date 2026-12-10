@@ -1,0 +1,16 @@
+Verify Keelo / main / run 48543094556 / e3fa99680785889f3d1aa90b15e8ff4add91d450
+GitHub Actions conclusion: success
+
+Verification / job 149140022144
+2026-12-10T12:13:54.1592841Z  Test Files  143 passed (143)
+2026-12-10T12:13:54.1596685Z       Tests  1382 passed (1382)
+
+Hosted Node, Java and Firestore Verification / job 149140021555
+2026-12-10T12:14:02.4302550Z HOSTED_VERIFY_STAGE=firestore-integration
+2026-12-10T12:15:33.0743719Z HOSTED_VERIFY_RESULT=PASS
+
+No Means No Proof / job 149140022102
+2026-12-10T12:13:25.6565335Z NEGATIVE_CONTROL_DETECTION=PASS
+2026-12-10T12:14:08.4852278Z   "result": "PASS",
+2026-12-10T12:14:20.9465945Z   "result": "PASS",
+2026-12-10T12:14:20.9469464Z   "receiptsVerified": 10000,
