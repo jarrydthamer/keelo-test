@@ -1,4 +1,5 @@
 {
+  "buildCommand": "node scripts/publish-evidence.mjs",
   "rewrites": [
     {
       "source": "/operational-impact",
