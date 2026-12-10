@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hosted Build Verification | KƎƎLO™</title>
+  <meta name="description" content="Hosted test results and verification gates for the KƎƎLO™ Executive Operating System.">
+  <link rel="canonical" href="https://keelo.au/evidence/build-verification.html">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Mono&amp;display=swap">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #edf2f3; font: 1rem/1.65 Inter, system-ui, sans-serif; }
+    main { width: min(100% - 32px, 1080px); margin: auto; padding-block: 32px 56px; }
+    h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; }
+    h2 { font-size: 1.1rem; }
+    p, li { color: #b4c5c8; }
+    a { color: #88e8f1; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #6cecff; outline-offset: 3px; }
+    code { overflow-wrap: anywhere; }
+  </style>
+  <link rel="stylesheet" href="/sections.css">
+</head>
+<body class="sections-existing">
+  <nav class="sections-back" aria-label="Back"><a href="/proofs.html#build-verification">← Back to Proofs</a></nav>
+  <main>
+    <h1>Hosted Build Verification</h1>
+    <p>Verify Keelo passed on the main branch on 10 December 2026, Sydney time.</p>
+    <div class="evidence-grid">
+      <article class="evidence-card"><span class="stat-code">UNIT VERIFICATION</span><strong class="tile-metric">1,382</strong><h2>Unit tests passed</h2><p>143 test files.</p></article>
+      <article class="evidence-card"><span class="stat-code">FIRESTORE INTEGRATION</span><strong class="tile-metric">7</strong><h2>Integration test files in the passing suite</h2><p>The retained hosted output confirms the suite passed. It does not give a full per-test total.</p></article>
+      <article class="evidence-card"><span class="stat-code">HOSTED VERIFICATION</span><strong class="tile-metric">5</strong><h2>Verification jobs passed</h2><p>Successful main-branch GitHub Actions run.</p></article>
+    </div>
+    <section class="evidence-card" aria-labelledby="gates">
+      <h2 id="gates">Completed verification jobs</h2>
+      <ul>
+        <li>Build and Architecture</li>
+        <li>Verification</li>
+        <li>Hosted Node, Java and Firestore Verification</li>
+        <li>No Means No Proof</li>
+        <li>Urbyte Activation Continuity</li>
+      </ul>
+      <p>Verified source commit <code>e3fa99680785889f3d1aa90b15e8ff4add91d450</code></p>
+      <p><a href="https://github.com/jarrydthamer/keelo-os/actions/runs/48543094556">Open GitHub Actions run 48543094556 (repository access required)</a></p>
+    </section>
+  </main>
+</body>
+</html>
