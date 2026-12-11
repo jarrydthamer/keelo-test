@@ -339,15 +339,14 @@
 
 .sections-home-wordmark {
   position: absolute;
-  z-index: 25;
-  inset: max(8px, env(safe-area-inset-top)) auto auto calc(max(8px, env(safe-area-inset-left)) + 54px);
-  display: flex;
-  align-items: center;
-  height: 44px;
+  z-index: 2;
+  top: 4%;
+  left: 3.7%;
+  width: 16.3%;
 }
 .sections-home-wordmark img {
   display: block;
-  width: clamp(108px, 13vw, 174px);
+  width: 100%;
   height: auto;
 }
 .hero-overview-copy {
