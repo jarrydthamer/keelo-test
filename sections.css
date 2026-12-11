@@ -322,7 +322,7 @@
 .sections-menu-button { border-color: var(--keelo-logo-teal); }
 .sections-menu nav a:hover { border-top-color: var(--keelo-logo-teal); }
 
-/* Cover the wordmark printed on the system map and centre the official shield inside the wireframe. */
+/* Cover the wordmark printed on the system map so it does not appear twice. */
 .poster::before {
   content: "";
   position: absolute;
@@ -336,16 +336,38 @@
   mask-composite: intersect;
   pointer-events: none;
 }
-.poster::after {
-  content: "";
+
+.sections-home-wordmark {
   position: absolute;
-  z-index: 1;
-  inset: 47.5% auto auto 50%;
-  height: 52%;
-  transform: translate(-50%, -50%);
-  opacity: .47;
-  mix-blend-mode: screen;
-  aspect-ratio: 1;
-  background: url("/keelo-watermark.webp") center / contain no-repeat;
-  pointer-events: none;
+  z-index: 25;
+  inset: max(8px, env(safe-area-inset-top)) auto auto calc(max(8px, env(safe-area-inset-left)) + 54px);
+  display: flex;
+  align-items: center;
+  height: 44px;
+}
+.sections-home-wordmark img {
+  display: block;
+  width: clamp(108px, 13vw, 174px);
+  height: auto;
+}
+.hero-overview-copy {
+  position: absolute;
+  inset: 9% 8%;
+  display: block;
+  padding: .3cqw;
+  background: #080a0b;
+  color: #ebe6dc;
+  font-size: .77cqw;
+  line-height: 1.28;
+  text-align: left;
+}
+.hero-overview-copy strong {
+  display: block;
+  margin-bottom: .7cqw;
+  color: #f5f0e6;
+  font-size: 1.02cqw;
+  font-weight: 500;
+}
+@media (max-width: 760px) {
+  .sections-landing .viewport { padding-top: calc(max(8px, env(safe-area-inset-top)) + 48px); }
 }
