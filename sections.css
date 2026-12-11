@@ -120,7 +120,7 @@
   width: 30px;
   height: 1px;
   margin-bottom: 14px;
-  background: var(--keelo-accent);
+  background: var(--keelo-logo-teal);
 }
 
 :is(.stat-card, .application-card, .pricing-card, .pricing-detail, .evidence-card):focus-within {
@@ -316,3 +316,8 @@
 
 /* Match the system map to the site palette while preserving its layout. */
 .poster > img { filter: grayscale(1); }
+
+/* Solid accents sampled from the official wordmark. */
+:root { --keelo-logo-teal: #55838f; }
+.sections-menu-button { border-color: var(--keelo-logo-teal); }
+.sections-menu nav a:hover { border-top-color: var(--keelo-logo-teal); }
