@@ -6,7 +6,7 @@ Included:
 - OWNER corrected to `URBTYE`
 - scrolling KEELO ticker
 - operational-impact statistic tiles
-- KEELO contact form addressed to jarryd@urbyte.com.au
+- KEELO contact form addressed to integrations@keelo.au
 - link back to https://www.urbyte.com.au/
 - Acknowledgement of Country
 - Terms & Conditions and Privacy pages
