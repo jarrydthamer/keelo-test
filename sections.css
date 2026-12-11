@@ -322,7 +322,7 @@
 .sections-menu-button { border-color: var(--keelo-logo-teal); }
 .sections-menu nav a:hover { border-top-color: var(--keelo-logo-teal); }
 
-/* Cover the wordmark printed on the system map and place the official shield. */
+/* Cover the wordmark printed on the system map and centre the official shield inside the wireframe. */
 .poster::before {
   content: "";
   position: absolute;
@@ -337,12 +337,12 @@
   content: "";
   position: absolute;
   z-index: 1;
-  inset: 3.7% auto auto 9.25%;
-  height: 9.4%;
+  inset: 47% auto auto 50%;
+  height: 19%;
+  transform: translate(-50%, -50%);
+  opacity: .34;
+  mix-blend-mode: screen;
   aspect-ratio: 1;
   background: url("/keelo-watermark.webp") center / contain no-repeat;
   pointer-events: none;
-}
-@media (max-width: 600px) {
-  .poster::after { left: 15%; }
 }
