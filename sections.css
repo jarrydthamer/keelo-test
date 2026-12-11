@@ -327,25 +327,24 @@
   content: "";
   position: absolute;
   z-index: 1;
-  inset: 5.35% auto auto 3.55%;
-  width: 16.75%;
-  height: 6.1%;
-  background: #080a0b;
+  inset: 5.1% auto auto 3.3%;
+  width: 17.2%;
+  height: 6.6%;
+  background: #060809;
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent),
+              linear-gradient(transparent, #000 12%, #000 88%, transparent);
+  mask-composite: intersect;
   pointer-events: none;
 }
 .poster::after {
   content: "";
   position: absolute;
   z-index: 1;
-  inset: 47% auto auto 50%;
-  height: 66%;
+  inset: 47.5% auto auto 50%;
+  height: 52%;
   transform: translate(-50%, -50%);
   opacity: .47;
   mix-blend-mode: screen;
-  filter: drop-shadow(.7px 0 0 var(--keelo-logo-teal))
-          drop-shadow(-.7px 0 0 var(--keelo-logo-teal))
-          drop-shadow(0 .7px 0 var(--keelo-logo-teal))
-          drop-shadow(0 -.7px 0 var(--keelo-logo-teal));
   aspect-ratio: 1;
   background: url("/keelo-watermark.webp") center / contain no-repeat;
   pointer-events: none;
