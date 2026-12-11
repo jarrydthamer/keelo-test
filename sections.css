@@ -314,8 +314,8 @@
 .panel-proof-link:hover,
 .panel-proof-link:focus-visible { border-color: #e4dfd5; color: #f5f0e6; }
 
-/* Match the system map to the site palette while preserving its layout. */
-.poster > img { filter: grayscale(1); }
+/* Give the system map a restrained teal tint. */
+.poster > img { filter: grayscale(1) sepia(.22) hue-rotate(145deg) saturate(1.35); }
 
 /* Solid accents sampled from the official wordmark. */
 :root { --keelo-logo-teal: #55838f; }

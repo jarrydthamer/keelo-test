@@ -170,8 +170,8 @@ body{overflow-x:hidden;overflow-y:auto}
 .viewport{min-height:100vh;height:100vh}
 
 .signal-ticker{
-  position:relative;overflow:hidden;border-top:1px solid rgba(228,223,213,.24);
-  border-bottom:1px solid rgba(228,223,213,.24);background:#0e0e0e;
+  position:relative;overflow:hidden;border-top:1px solid var(--keelo-logo-teal);
+  border-bottom:1px solid var(--keelo-logo-teal);background:#0e0e0e;
 }
 .signal-ticker::before,.signal-ticker::after{
   content:"";position:absolute;top:0;bottom:0;width:12vw;z-index:2;pointer-events:none
@@ -181,9 +181,9 @@ body{overflow-x:hidden;overflow-y:auto}
 .ticker-track{
   display:flex;width:max-content;align-items:center;gap:28px;padding:16px 0;
   animation:ticker 28s linear infinite;
-  font:500 10px/1 Space Mono,monospace;letter-spacing:.22em;color:#d3cec4;white-space:nowrap
+  font:500 10px/1 Space Mono,monospace;letter-spacing:.22em;color:var(--keelo-logo-teal);white-space:nowrap
 }
-.ticker-track b{font-size:7px;color:var(--cyan);text-shadow:0 0 9px var(--cyan)}
+.ticker-track b{font-size:7px;color:inherit}
 @keyframes ticker{to{transform:translateX(-50%)}}
 
 .impact,.contact-band,.site-footer{
