@@ -340,8 +340,12 @@
   inset: 47% auto auto 50%;
   height: 19%;
   transform: translate(-50%, -50%);
-  opacity: .34;
+  opacity: .47;
   mix-blend-mode: screen;
+  filter: drop-shadow(.7px 0 0 var(--keelo-logo-teal))
+          drop-shadow(-.7px 0 0 var(--keelo-logo-teal))
+          drop-shadow(0 .7px 0 var(--keelo-logo-teal))
+          drop-shadow(0 -.7px 0 var(--keelo-logo-teal));
   aspect-ratio: 1;
   background: url("/keelo-watermark.webp") center / contain no-repeat;
   pointer-events: none;
