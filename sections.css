@@ -260,7 +260,7 @@
   display: block;
   width: 1.4cqw;
   margin: .62cqw 0 .42cqw;
-  border-top: 1px solid #e4dfd5;
+  border-top: 1px solid var(--keelo-logo-teal);
 }
 .hero-proof-result {
   position: relative;
@@ -274,7 +274,7 @@
   width: .22cqw;
   height: .22cqw;
   border-radius: 50%;
-  background: #e4dfd5;
+  background: var(--keelo-logo-teal);
 }
 .hero-proof-result b { font-weight: inherit; }
 .keelo-positioning .positioning-link,
