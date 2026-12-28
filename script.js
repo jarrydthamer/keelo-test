@@ -4,13 +4,13 @@ const content = {
     code: "01", label: "KƎƎLO™",
     eyebrow: "KƎƎLO™ / URBYTE",
     title: "Executive operating system",
-    intro: "KƎƎLO™ is the Executive Operating System. Compute-Agnostic Governed Execution Infrastructure evaluates policy and current delegated authority before controlled effective execution. Capability ≠ Authority. WRSaaS™ means Waste Recovery Software as a Service, the commercial and operating model.",
+    intro: "KEELO is the Executive Operating System. Compute-Agnostic Governed Execution Infrastructure evaluates policy and current delegated authority before controlled effective execution. Capability ≠ Authority. WRSaaS™ means Waste Recovery Software as a Service, the commercial and operating model.",
     summary: "The organisation-agnostic governance and execution engine for evidence, persistent state, authorised execution, durable execution receipts and verified outcomes.",
     sections: [
-      {title:"Persistent state", text:"KƎƎLO™ maintains the durable operational state of an organisation across people, sessions, vendors and source systems.", bullets:["Canonical organisational context","Versioned decisions and obligations","Recoverable execution state"]},
+      {title:"Persistent state", text:"KEELO maintains the durable operational state of an organisation across people, sessions, vendors and source systems.", bullets:["Canonical organisational context","Versioned decisions and obligations","Recoverable execution state"]},
       {title:"Governed execution", text:"Actions move through explicit authority boundaries rather than ad-hoc operator behaviour.", bullets:["Policy-aware action gates","Deterministic state transitions","Traceable approvals and overrides"]},
       {title:"Evidence integrity", text:"Every governed action is tied to provenance so outcomes can be explained, reconstructed and audited.", bullets:["Evidence lineage","Actor and system attribution","Decision-to-outcome traceability"]},
-      {title:"Organisation agnostic", text:"The core does not encode one organisation\'s workflow. Organisation-specific manifests remain outside KƎƎLO™ Core. Urbyte™ is a domain-specific implementation built on KƎƎLO™.", bullets:["Reusable governance primitives","Organisation-scoped configuration","Adapter-driven integrations"]}
+      {title:"Organisation agnostic", text:"The core does not encode one organisation\'s workflow. Organisation-specific manifests remain outside KEELO Core. Urbyte™ is a domain-specific implementation built on KEELO.", bullets:["Reusable governance primitives","Organisation-scoped configuration","Adapter-driven integrations"]}
     ]
   },
   proofs: {
@@ -30,12 +30,12 @@ const content = {
     code:"03", label:"ARCHITECTURE",
     eyebrow:"KƎƎLO™ / CORE ARCHITECTURE",
     title:"Core Architecture",
-    intro:"KƎƎLO™ separates neutral governance primitives from orchestration, external integrations and organisation-specific context. This keeps the core deterministic and the integration boundary explicit.",
+    intro:"KEELO separates neutral governance primitives from orchestration, external integrations and organisation-specific context. This keeps the core deterministic and the integration boundary explicit.",
     summary:"Four architectural layers separate invariant governance from runtime behaviour, external systems and each organisation's isolated context.",
     sections:[
-      {title:"Core",text:"Neutral governance primitives define the invariant semantics KƎƎLO™ relies on.",bullets:["Identity and authority","State and transitions","Evidence references","Obligations and decisions"]},
+      {title:"Core",text:"Neutral governance primitives define the invariant semantics KEELO relies on.",bullets:["Identity and authority","State and transitions","Evidence references","Obligations and decisions"]},
       {title:"Runtime",text:"The runtime orchestrates governed operations and advances state using deterministic transition rules.",bullets:["Command orchestration","Concurrency control","Retries and idempotency","Execution receipts"]},
-      {title:"Adapter",text:"Adapters are the only boundary through which KƎƎLO™ communicates with source and execution systems.",bullets:["Typed interfaces","Input normalisation","Output verification","Failure isolation"]},
+      {title:"Adapter",text:"Adapters are the only boundary through which KEELO communicates with source and execution systems.",bullets:["Typed interfaces","Input normalisation","Output verification","Failure isolation"]},
       {title:"Organisation Instance",text:"Each organisation operates inside an isolated context containing its policies, state and integration bindings.",bullets:["Tenant isolation","Organisation policies","Scoped credentials","Independent state"]}
     ]
   },
@@ -43,11 +43,11 @@ const content = {
     code:"04", label:"PURPOSE",
     eyebrow:"KƎƎLO™ / WHY IT EXISTS",
     title:"Why it exists",
-    intro:"Organisations generate evidence, decisions and obligations faster than ordinary systems can govern them. KƎƎLO™ preserves continuity and authority across fragmented tools so execution remains controlled and reconstructable.",
-    summary:"KƎƎLO™ exists because execution spans more systems than any one application can safely govern.",
+    intro:"Organisations generate evidence, decisions and obligations faster than ordinary systems can govern them. KEELO preserves continuity and authority across fragmented tools so execution remains controlled and reconstructable.",
+    summary:"KEELO exists because execution spans more systems than any one application can safely govern.",
     sections:[
       {title:"Continuity",text:"The organisation should retain its operational memory independently of individual operators or vendor interfaces.",bullets:["Durable organisational state","Cross-system continuity","Recoverable context"]},
-      {title:"Authority",text:"Permissions are not enough. KƎƎLO™ records the authority basis for each governed action.",bullets:["Role and mandate","Delegation chain","Approval evidence"]},
+      {title:"Authority",text:"Permissions are not enough. KEELO records the authority basis for each governed action.",bullets:["Role and mandate","Delegation chain","Approval evidence"]},
       {title:"Obligations",text:"Commitments and duties become explicit state rather than informal notes buried across systems.",bullets:["Owned obligations","Due-state tracking","Resolution evidence"]},
       {title:"Repeatability",text:"High-value operations can be executed consistently rather than recreated from memory each time.",bullets:["Deterministic pathways","Idempotent commands","Auditable outcomes"]}
     ]
@@ -56,7 +56,7 @@ const content = {
     code:"05", label:"DESIGN",
     eyebrow:"KƎƎLO™ / BY DESIGN",
     title:"By Design",
-    intro:"KƎƎLO™ is intentionally conservative at its core: persistent, traceable, deterministic and isolated by organisation. Those constraints make it safe to coordinate systems that were never designed to share governance.",
+    intro:"KEELO is intentionally conservative at its core: persistent, traceable, deterministic and isolated by organisation. Those constraints make it safe to coordinate systems that were never designed to share governance.",
     summary:"The design prioritises durable state and explainable execution over convenience shortcuts.",
     sections:[
       {title:"Persistent state",text:"Authoritative state survives processes, sessions and system restarts.",bullets:["Durable storage","Explicit lifecycle","Replayable history"]},
@@ -69,12 +69,12 @@ const content = {
     code:"06", label:"BOUNDARIES",
     eyebrow:"KƎƎLO™ / SYSTEM BOUNDARIES",
     title:"System Boundaries",
-    intro:"KƎƎLO™ does not become the business systems it governs. It preserves the governance record and coordinates through adapters, leaving raw source data and domain ownership where they belong.",
-    summary:"A narrow core with strict boundaries prevents KƎƎLO™ from becoming an unmaintainable duplicate of every connected system.",
+    intro:"KEELO does not become the business systems it governs. It preserves the governance record and coordinates through adapters, leaving raw source data and domain ownership where they belong.",
+    summary:"A narrow core with strict boundaries prevents KEELO from becoming an unmaintainable duplicate of every connected system.",
     sections:[
-      {title:"No raw-source ingestion by default",text:"KƎƎLO™ references and normalises only the evidence required for governance rather than duplicating entire source datasets.",bullets:["Minimal evidence footprint","Reference over replication","Explicit retention rules"]},
+      {title:"No raw-source ingestion by default",text:"KEELO references and normalises only the evidence required for governance rather than duplicating entire source datasets.",bullets:["Minimal evidence footprint","Reference over replication","Explicit retention rules"]},
       {title:"Does not replace source systems",text:"CRM, finance, HR, project and operational systems remain authoritative for their native domains.",bullets:["Domain ownership preserved","Source-of-truth boundaries","Adapter contracts"]},
-      {title:"No organisation business logic in Core",text:"Organisation-specific rules belong in scoped configuration and policies, not in neutral KƎƎLO™ primitives.",bullets:["Portable core","Configurable policy","Reduced coupling"]},
+      {title:"No organisation business logic in Core",text:"Organisation-specific rules belong in scoped configuration and policies, not in neutral KEELO primitives.",bullets:["Portable core","Configurable policy","Reduced coupling"]},
       {title:"Adapter-only integration boundary",text:"All external effects cross typed adapters so they can be verified, retried, isolated and audited.",bullets:["Controlled side effects","Integration observability","Failure containment"]}
     ]
   }
