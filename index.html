@@ -173,20 +173,37 @@
 @keyframes railHorizontal{0%{transform:translateX(-100%)}39%,100%{transform:translateX(420%)}}
 @keyframes cornerTransfer{0%,28%,40%,100%{filter:grayscale(1) brightness(2)}32%,35%{filter:grayscale(1) brightness(5) drop-shadow(0 0 7px #a4fff6)}}
 .signal-art path{animation:none}
-.signal-art #circuit{stroke-dasharray:.044 1.1;stroke-dashoffset:.044}
+.signal-art #dishLaunch{stroke-dasharray:0.21 1.1;stroke-dashoffset:0.21;stroke-width:1.45;stroke:#fff9e8}
+.signal-art #tilesLeft{stroke-dasharray:0.063 1.1;stroke-dashoffset:0.063;stroke-width:1.45;stroke:#fff9e8}
+.signal-art #tilesRight{stroke-dasharray:0.063 1.1;stroke-dashoffset:0.063;stroke-width:1.45;stroke:#fff9e8}
+.signal-art #serverLeft{stroke-dasharray:0.16 1.1;stroke-dashoffset:0.16;stroke-width:0.88;stroke:#a6dedb}
+.signal-art #serverRight{stroke-dasharray:0.16 1.1;stroke-dashoffset:0.16;stroke-width:0.88;stroke:#a6dedb}
+.signal-art #excavator{stroke-dasharray:0.12 1.1;stroke-dashoffset:0.12;stroke-width:0.88;stroke:#a6dedb}
+.signal-art #house{stroke-dasharray:0.18 1.1;stroke-dashoffset:0.18;stroke-width:0.88;stroke:#a6dedb}
+.signal-art #tower{stroke-dasharray:0.15 1.1;stroke-dashoffset:0.15;stroke-width:0.88;stroke:#a6dedb}
+.signal-art #windFarm{stroke-dasharray:0.12 1.1;stroke-dashoffset:0.12;stroke-width:0.88;stroke:#a6dedb}
+.signal-art #harbour{stroke-dasharray:0.16 1.1;stroke-dashoffset:0.16;stroke-width:0.88;stroke:#a6dedb}
 #core-glint,.lit-mesh{opacity:0}
 #expandingBand,#core-glint{transform-origin:418px 218px}
 @media(prefers-reduced-motion:no-preference){
 .signal-art #dishFeed{animation:feedDish 10s linear infinite}
 .signal-art path:not([id]){animation:traceDish 10s linear infinite}
-.signal-art #circuit{animation:oneCircuit 10s linear infinite}
+.signal-art #dishLaunch{animation:dishLaunch 10s linear infinite}@keyframes dishLaunch{0%,46%{opacity:0;stroke-dashoffset:0.21}46.4%,50.3%{opacity:1}51%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #tilesLeft{animation:tilesLeft 10s linear infinite}@keyframes tilesLeft{0%,50%{opacity:0;stroke-dashoffset:0.063}50.4%,81.3%{opacity:1}82%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #tilesRight{animation:tilesRight 10s linear infinite}@keyframes tilesRight{0%,50%{opacity:0;stroke-dashoffset:0.063}50.4%,81.3%{opacity:1}82%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #serverLeft{animation:serverLeft 10s linear infinite}@keyframes serverLeft{0%,50%{opacity:0;stroke-dashoffset:0.16}50.4%,65.3%{opacity:1}66%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #serverRight{animation:serverRight 10s linear infinite}@keyframes serverRight{0%,50%{opacity:0;stroke-dashoffset:0.16}50.4%,65.3%{opacity:1}66%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #excavator{animation:excavator 10s linear infinite}@keyframes excavator{0%,54%{opacity:0;stroke-dashoffset:0.12}54.4%,71.3%{opacity:1}72%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #house{animation:house 10s linear infinite}@keyframes house{0%,53%{opacity:0;stroke-dashoffset:0.18}53.4%,66.3%{opacity:1}67%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #tower{animation:tower 10s linear infinite}@keyframes tower{0%,59%{opacity:0;stroke-dashoffset:0.15}59.4%,77.3%{opacity:1}78%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #windFarm{animation:windFarm 10s linear infinite}@keyframes windFarm{0%,53%{opacity:0;stroke-dashoffset:0.12}53.4%,72.3%{opacity:1}73%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art #harbour{animation:harbour 10s linear infinite}@keyframes harbour{0%,59%{opacity:0;stroke-dashoffset:0.16}59.4%,77.3%{opacity:1}78%,100%{opacity:0;stroke-dashoffset:-1}}
 #core-glint{filter:drop-shadow(0 0 6px #92ebe9);animation:coreLight 10s ease-out infinite}
 .lit-mesh{opacity:1;filter:grayscale(1) brightness(4.5) drop-shadow(0 0 1px #8fdedb);mix-blend-mode:screen}
 #expandingBand{animation:radiate 10s linear infinite}
 }
 @keyframes feedDish{0%,32%{opacity:0;stroke-dashoffset:.24}33%{opacity:1}40%{opacity:1}42%,100%{opacity:0;stroke-dashoffset:-1}}
 @keyframes traceDish{0%,40%{opacity:0;stroke-dashoffset:.24}41%,46%{opacity:1}48%,100%{opacity:0;stroke-dashoffset:-1}}
-@keyframes oneCircuit{0%,46%{opacity:0;stroke-dashoffset:.044}47%,80%{opacity:1}82%,100%{opacity:0;stroke-dashoffset:-1}}
 @keyframes coreLight{0%,79%{opacity:0;transform:scale(.2)}81%{opacity:1;transform:scale(1.5)}86%,100%{opacity:0;transform:scale(.4)}}
 @keyframes radiate{0%,80%{transform:scale(0)}98%,100%{transform:scale(1)}}
 </style></head>
@@ -206,7 +223,16 @@
         <p>The KƎƎLO™ operating loop is: Detect → Verify → Govern → Act → Measure → Reduce → Prevent.</p>
         <p>KƎƎLO™ is the organisation-agnostic governance and execution engine. Urbyte™ is the enterprise allocation-waste verification implementation built on KƎƎLO™. Urbyte proves. KƎƎLO™ governs.</p>
       </section>
-      <div class="poster" id="poster"><svg class="signal-art" aria-hidden="true" viewBox="0 0 836 470" preserveAspectRatio="none"><path id="dishFeed" d="M812 423 L775 408 L767 408 L781 383 L762 360 L746 345" pathLength="1"/><path  d="M746 345 Q800 307 791 339 Q781 362 750 382 Q710 404 731 365 L746 345" pathLength="1"/><path  d="M746 345 L773 369 L790 336 Q799 321 777 331 Z" pathLength="1"/><path id="circuit" pathLength="1" d="M746 345 L706 345 L702 342 V415 L694 423 H590 L582 415 V310 L590 302 H694 L702 310 V342 L700 270 L692 278 H590 L582 270 V179 L590 171 H692 L700 179 V270 L712 235 L712 171 L699 158 L658 148 L558 153 L529 119 V38 L537 30 H653 L661 38 V119 L653 127 H537 L529 119 L472 105 L418 64 L364 105 L313 119 V38 L305 30 H189 L181 38 V119 L189 127 H305 L313 119 L277 153 L252 179 L244 171 H120 L112 179 V262 L120 270 H244 L252 262 V179 L274 222 L279 295 L252 303 V415 L244 423 H120 L112 415 V303 L120 295 H244 L252 303 L279 295 L319 276 L347 261 L385 240 L418 218"/>
+      <div class="poster" id="poster"><svg class="signal-art" aria-hidden="true" viewBox="0 0 836 470" preserveAspectRatio="none"><path id="dishFeed" d="M812 423 L775 408 L767 408 L781 383 L762 360 L746 345" pathLength="1"/><path  d="M746 345 Q800 307 791 339 Q781 362 750 382 Q710 404 731 365 L746 345" pathLength="1"/><path  d="M746 345 L773 369 L790 336 Q799 321 777 331 Z" pathLength="1"/><path id="dishLaunch" pathLength="1" d="M746 345 Q717 316 707 298 Q701 287 677 288 Q610 284 555 295 L474 332 L418 303"/>
+<path id="tilesLeft" pathLength="1" d="M418 303 L359 332 L279 295 L252 303 V415 L244 423 H120 L112 415 V303 L120 295 H244 L252 303 L252 262 L244 270 H120 L112 262 V179 L120 171 H244 L252 179 V262 L276 222 L277 153 L313 119 L305 127 H189 L181 119 V38 L189 30 H305 L313 38 V119 L364 105 L418 138 V218"/>
+<path id="tilesRight" pathLength="1" d="M418 303 L474 332 L555 295 L582 310 V415 L590 423 H694 L702 415 V310 L694 302 H590 L582 310 V270 L590 278 H692 L700 270 V179 L692 171 H590 L582 179 V270 L555 222 L558 153 L529 119 L537 127 H653 L661 119 V38 L653 30 H537 L529 38 V119 L472 105 L418 138 V218"/>
+<path id="serverLeft" pathLength="1" d="M418 303 V364 L392 358 L369 364 L390 370 L418 364 L418 382 L371 394 L343 386 L320 392 V426 L384 443 V404 L361 398 L384 393 L407 399 V437 L418 442"/>
+<path id="serverRight" pathLength="1" d="M418 303 V364 L444 358 L468 364 L445 370 L418 364 L418 382 L466 394 L493 386 L516 392 V426 L451 443 V404 L474 398 L451 393 L429 399 V437 L418 442"/>
+<path id="excavator" pathLength="1" d="M418 364 L267 416 L218 434 H117 L121 420 L112 397 L57 398 L44 389 L47 358 L77 338 L90 381 L74 346 L51 365 L46 399 L57 418 L120 429"/>
+<path id="house" pathLength="1" d="M279 295 Q249 288 213 283 L109 277 L44 272 V242 L77 228 L108 244 V272 H84 V246 L65 233 L44 242"/>
+<path id="tower" pathLength="1" d="M277 153 C236 135 183 177 136 121 Q109 92 74 98 V71 H69 V110 L75 161 L60 144 L48 157 L55 92 V59 L61 104 L66 58 V158"/>
+<path id="windFarm" pathLength="1" d="M555 295 Q592 281 636 288 L701 267 L730 291 L814 272 L776 260 L699 257 L719 275 L789 268 L753 260 V224 L738 233 L753 224 L757 203 L753 224 L771 233 L787 229 L795 211 L787 229 V265 L787 229 L798 241 H809 V267"/>
+<path id="harbour" pathLength="1" d="M558 153 C606 121 625 172 672 126 L667 106 L681 124 L678 97 Q700 108 701 125 L721 114 Q764 70 811 113 L811 100 H819 V125 H661"/>
 <defs>
 <clipPath id="meshOnly"><polygon points="418,58 475,101 562,150 560,296 475,338 418,365 358,338 274,296 272,150 360,101"/></clipPath>
 <radialGradient id="waveBand"><stop stop-color="white" stop-opacity="0"/><stop offset=".46" stop-color="white" stop-opacity="0"/><stop offset=".79" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
