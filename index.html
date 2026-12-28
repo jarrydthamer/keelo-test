@@ -127,7 +127,14 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=official-shield" />
 <link rel="stylesheet" href="/sections.css?v=hero-wordmark">
 <script src="/sections.js" defer></script>
-</head>
+<style>.sections-landing main.viewport{position:relative;--edge-y:72px}.edge-down,.edge-across{position:absolute;pointer-events:none;overflow:hidden;background:#767e80;z-index:12}
+.edge-down{top:0;right:23px;width:2px;bottom:var(--edge-y)}
+.edge-across{left:0;right:23px;height:2px;bottom:var(--edge-y)}
+.edge-down::after,.edge-across::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#91bab9 70%,#fffbed);width:24%;animation:edgeAcross 5s linear infinite}
+.edge-down::after{background:linear-gradient(transparent,#91bab9 70%,#fffbed);height:24%;width:100%;animation-name:edgeDown}
+@keyframes edgeAcross{from{transform:translateX(-100%)}80%,to{transform:translateX(420%)}}
+@keyframes edgeDown{from{transform:translateY(-100%)}80%,to{transform:translateY(420%)}}
+@media(prefers-reduced-motion:reduce){.edge-down::after,.edge-across::after{animation:none;display:none}}</style></head>
 <body class="sections-landing">
 <button type="button" class="sections-menu-button" aria-label="Open site menu" aria-controls="sections-menu" aria-expanded="false">☰</button>
 <dialog class="sections-menu" id="sections-menu" aria-labelledby="sections-menu-title">
@@ -177,7 +184,7 @@
           <span>INTERACTIVE SYSTEM MAP</span>
         </div>
       </div>
-    </main>
+    <i class="edge-down" aria-hidden="true"></i><i class="edge-across" aria-hidden="true"></i></main>
 <section class="signal-ticker" aria-label="KƎƎLO™ operating principles">
       <div class="ticker-track">
         <span>KƎƎLO™ // PERSISTENT STATE</span><b>◆</b>
