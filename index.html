@@ -165,7 +165,6 @@
 .signal-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:6;fill:none;stroke:#c0eee9;stroke-width:1.3;stroke-linecap:round}
 .signal-art path{opacity:0;stroke-dasharray:.24 1.1;stroke-dashoffset:.24;filter:drop-shadow(0 0 2px #88e4df)}
 @media(prefers-reduced-motion:no-preference){
-.signal-art path{animation:carrySignal 10s linear infinite}
 .edge-down::after{animation:railVertical 10s linear infinite}
 .signal-ticker .edge-across::after{animation:railHorizontal 10s linear infinite}
 #sales-emblem img{animation:cornerTransfer 10s linear infinite}
@@ -173,7 +172,23 @@
 @keyframes railVertical{0%{transform:translateY(-100%)}39%,100%{transform:translateY(420%)}}
 @keyframes railHorizontal{0%{transform:translateX(-100%)}39%,100%{transform:translateX(420%)}}
 @keyframes cornerTransfer{0%,28%,40%,100%{filter:grayscale(1) brightness(2)}32%,35%{filter:grayscale(1) brightness(5) drop-shadow(0 0 7px #a4fff6)}}
-@keyframes carrySignal{0%{opacity:0;stroke-dashoffset:.24}1%{opacity:.95}10%{opacity:.85}13%,100%{opacity:0;stroke-dashoffset:-1}}
+.signal-art path{animation:none}
+.signal-art #circuit{stroke-dasharray:.044 1.1;stroke-dashoffset:.044}
+#core-glint,.lit-mesh{opacity:0}
+#expandingBand,#core-glint{transform-origin:418px 218px}
+@media(prefers-reduced-motion:no-preference){
+.signal-art #dishFeed{animation:feedDish 10s linear infinite}
+.signal-art path:not([id]){animation:traceDish 10s linear infinite}
+.signal-art #circuit{animation:oneCircuit 10s linear infinite}
+#core-glint{filter:drop-shadow(0 0 6px #92ebe9);animation:coreLight 10s ease-out infinite}
+.lit-mesh{opacity:1;filter:grayscale(1) brightness(4.5) drop-shadow(0 0 1px #8fdedb);mix-blend-mode:screen}
+#expandingBand{animation:radiate 10s linear infinite}
+}
+@keyframes feedDish{0%,32%{opacity:0;stroke-dashoffset:.24}33%{opacity:1}40%{opacity:1}42%,100%{opacity:0;stroke-dashoffset:-1}}
+@keyframes traceDish{0%,40%{opacity:0;stroke-dashoffset:.24}41%,46%{opacity:1}48%,100%{opacity:0;stroke-dashoffset:-1}}
+@keyframes oneCircuit{0%,46%{opacity:0;stroke-dashoffset:.044}47%,80%{opacity:1}82%,100%{opacity:0;stroke-dashoffset:-1}}
+@keyframes coreLight{0%,79%{opacity:0;transform:scale(.2)}81%{opacity:1;transform:scale(1.5)}86%,100%{opacity:0;transform:scale(.4)}}
+@keyframes radiate{0%,80%{transform:scale(0)}98%,100%{transform:scale(1)}}
 </style></head>
 <body class="sections-landing">
 <button type="button" class="sections-menu-button" aria-label="Open site menu" aria-controls="sections-menu" aria-expanded="false">☰</button>
@@ -191,7 +206,16 @@
         <p>The KƎƎLO™ operating loop is: Detect → Verify → Govern → Act → Measure → Reduce → Prevent.</p>
         <p>KƎƎLO™ is the organisation-agnostic governance and execution engine. Urbyte™ is the enterprise allocation-waste verification implementation built on KƎƎLO™. Urbyte proves. KƎƎLO™ governs.</p>
       </section>
-      <div class="poster" id="poster"><svg class="signal-art" aria-hidden="true" viewBox="0 0 836 470" preserveAspectRatio="none"><path id="dishFeed" d="M812 423 L775 408 L767 408 L781 383 L762 360 L746 345" pathLength="1" style="animation-delay:3.25s;animation-duration:10s"/><path  d="M746 345 Q800 307 791 339 Q781 362 750 382 Q710 404 731 365 L746 345" pathLength="1" style="animation-delay:4s;animation-duration:10s"/><path  d="M746 345 L773 369 L790 336 Q799 321 777 331 Z" pathLength="1" style="animation-delay:4s;animation-duration:10s"/><path  d="M746 345 L707 345 L700 337 L700 310 L693 302 H591 L582 311 V354 C572 348 566 306 555 295 L487 261 L418 218" pathLength="1" style="animation-delay:4.55s;animation-duration:10s"/><path  d="M418 218 L418 64 L364 105 L277 153 L347 180 L418 138 L487 180 L558 153 L472 105 L418 64" pathLength="1" style="animation-delay:5.35s;animation-duration:10s"/><path  d="M418 218 L347 180 V261 L418 303 L487 261 V180 L418 218 L418 364 L268 416 L418 458 L568 416 L418 364" pathLength="1" style="animation-delay:5.35s;animation-duration:10s"/><path  d="M418 218 L487 261 L555 295 L515 276 L474 332 L418 364 L359 332 L319 276 L279 295 L347 261 L418 218" pathLength="1" style="animation-delay:5.35s;animation-duration:10s"/><path  d="M418 218 L277 153 C218 117 209 185 135 120 Q111 94 67 96 V58" pathLength="1" style="animation-delay:5.35s;animation-duration:10s"/><path  d="M418 218 L558 153 C605 121 627 177 679 126 Q748 58 811 124" pathLength="1" style="animation-delay:5.35s;animation-duration:10s"/><path  d="M418 218 L275 222 C252 253 265 285 196 282 L113 281" pathLength="1" style="animation-delay:5.35s;animation-duration:10s"/><path  d="M418 218 L555 222 Q574 227 582 264 L592 277 H690 L752 277 L753 220" pathLength="1" style="animation-delay:5.35s;animation-duration:10s"/><path  d="M189 30 H305 l8 8 V119 l-8 8 H189 l-8 -8 V38 Z" pathLength="1" style="animation-delay:6.325s;animation-duration:10s"/><path  d="M537 30 H653 l8 8 V119 l-8 8 H537 l-8 -8 V38 Z" pathLength="1" style="animation-delay:6.325s;animation-duration:10s"/><path  d="M120 171 H244 l8 8 V262 l-8 8 H120 l-8 -8 V179 Z" pathLength="1" style="animation-delay:6.6775s;animation-duration:10s"/><path  d="M590 171 H692 l8 8 V270 l-8 8 H590 l-8 -8 V179 Z" pathLength="1" style="animation-delay:6.6775s;animation-duration:10s"/><path  d="M120 295 H244 l8 8 V415 l-8 8 H120 l-8 -8 V303 Z" pathLength="1" style="animation-delay:6.9875s;animation-duration:10s"/><path  d="M590 302 H694 l8 8 V415 l-8 8 H590 l-8 -8 V310 Z" pathLength="1" style="animation-delay:7.005s;animation-duration:10s"/></svg>
+      <div class="poster" id="poster"><svg class="signal-art" aria-hidden="true" viewBox="0 0 836 470" preserveAspectRatio="none"><path id="dishFeed" d="M812 423 L775 408 L767 408 L781 383 L762 360 L746 345" pathLength="1"/><path  d="M746 345 Q800 307 791 339 Q781 362 750 382 Q710 404 731 365 L746 345" pathLength="1"/><path  d="M746 345 L773 369 L790 336 Q799 321 777 331 Z" pathLength="1"/><path id="circuit" pathLength="1" d="M746 345 L706 345 L702 342 V415 L694 423 H590 L582 415 V310 L590 302 H694 L702 310 V342 L700 270 L692 278 H590 L582 270 V179 L590 171 H692 L700 179 V270 L712 235 L712 171 L699 158 L658 148 L558 153 L529 119 V38 L537 30 H653 L661 38 V119 L653 127 H537 L529 119 L472 105 L418 64 L364 105 L313 119 V38 L305 30 H189 L181 38 V119 L189 127 H305 L313 119 L277 153 L252 179 L244 171 H120 L112 179 V262 L120 270 H244 L252 262 V179 L274 222 L279 295 L252 303 V415 L244 423 H120 L112 415 V303 L120 295 H244 L252 303 L279 295 L319 276 L347 261 L385 240 L418 218"/>
+<defs>
+<clipPath id="meshOnly"><polygon points="418,58 475,101 562,150 560,296 475,338 418,365 358,338 274,296 272,150 360,101"/></clipPath>
+<radialGradient id="waveBand"><stop stop-color="white" stop-opacity="0"/><stop offset=".46" stop-color="white" stop-opacity="0"/><stop offset=".79" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="lightBand" maskUnits="userSpaceOnUse" x="260" y="50" width="320" height="320"><circle id="expandingBand" cx="418" cy="218" r="288" fill="url(#waveBand)" stroke="none"/></mask>
+</defs>
+<g clip-path="url(#meshOnly)" stroke="none">
+<image class="lit-mesh" href="keelo-hero.png" width="836" height="470" preserveAspectRatio="none" mask="url(#lightBand)"/>
+<circle id="core-glint" cx="418" cy="218" r="4" fill="#fffbea"/>
+</g></svg>
         <a class="sections-home-wordmark" href="/" aria-label="KƎƎLO™ home"><img src="/keelo-official-wordmark.webp" alt="KƎƎLO™" width="539" height="164"></a>
         <img src="keelo-hero.png" alt="KƎƎLO™ system architecture overview" draggable="false" />
 
