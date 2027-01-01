@@ -124,7 +124,7 @@
       <div class="section-heading execution-ledger-heading">
         <div class="eyebrow">KƎƎLO™ / EXECUTION PATH LEDGER</div>
         <h2 id="executionLedgerTitle">From Intent to Verified Outcome.</h2>
-        <p>An instruction becomes an action only when permission is valid. KEELO records the result and keeps unresolved work visible.</p>
+        <p>An authorised instruction is not yet a verified outcome. KEELO records the execution obligation before a governed external effect, retains its receipts and keeps unresolved work visible.</p>
       </div>
       <div class="execution-architecture" aria-label="KEELO governed execution architecture">
         <div class="execution-architecture-rail" aria-hidden="true">
@@ -148,7 +148,7 @@
               <span class="authority-principle">Capability ≠ Authority</span>
             </div>
             <strong>KEELO Core</strong>
-            <p class="execution-core-role">KEELO checks the rules, current permission and operating state before acting.</p>
+            <p class="execution-core-role">KEELO checks the rules, current authority and operating state before acting.</p>
             <ol class="execution-core-services" aria-label="KEELO Core authority services">
               <li><code>OrganisationPolicyEvaluator</code></li>
               <li><code>DelegatedExecutionAuthorityService</code></li>
@@ -163,7 +163,7 @@
           <li class="execution-node">
             <span class="execution-step">05 / RECEIPT</span>
             <strong>Durable Receipt</strong>
-            <p>An enduring record shows what happened and what still needs attention.</p>
+            <p>The receipt links the observed result to the authorised request and its execution obligation.</p>
           </li>
           <li class="execution-node">
             <span class="execution-step">06 / VERIFY</span>
@@ -209,14 +209,14 @@
       <span class="execution-step" aria-hidden="true">04</span>
       <div>
         <h4>Effect</h4>
-        <p>An authorised operation crosses a controlled adapter into the target system. Duplicate protection applies within the tested execution and receiver contract.</p>
+        <p>KEELO retains the execution obligation before an authorised operation crosses a controlled adapter. Duplicate protection applies within the tested execution and receiver contract.</p>
       </div>
     </li>
     <li class="ledger-detail-step">
       <span class="execution-step" aria-hidden="true">05</span>
       <div>
         <h4>Receipt</h4>
-        <p>The receipt records the outcome available to KEELO and ties it to the authority and evidence behind the request.</p>
+        <p>The durable receipt records the observed result and ties it to the execution obligation, authority and evidence behind the request.</p>
       </div>
     </li>
     <li class="ledger-detail-step">
@@ -230,7 +230,7 @@
       <span class="execution-step" aria-hidden="true">07</span>
       <div>
         <h4>Reconciliation</h4>
-        <p>The system compares the request, receipt and observed result. Any unresolved work stays open until it can be accounted for.</p>
+        <p>The system compares the obligation, receipt and observed result. Uncertain effects remain unresolved until reconciled; a missing confirmation is not permission to repeat the action.</p>
       </div>
     </li>
   </ol>
