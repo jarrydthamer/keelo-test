@@ -15,15 +15,15 @@ const content = {
   },
   proofs: {
     code: "02",
-    label: "VALIDATION",
-    eyebrow: "KƎƎLO™ / VALIDATION",
-    title: "Controlled Proofs",
-    intro: "Inspect the controlled results for compute verification, fleet baselines and governed AI execution.",
-    summary: "Evidence from bounded tests, with source reports and scope available on the Validation page.",
+    label: "VALUE",
+    eyebrow: "KƎƎLO™ / COMMERCIAL VALUE",
+    title: "Commercial Value",
+    intro: "Set a business objective. KEELO coordinates authorised work, retains execution state and connects observed results to evidence. Apply the operating architecture to cost recovery, operational performance or risk reduction.",
+    summary: "Recover value, retain control and verify results from objective to outcome.",
     sections: [
-      {title: "Compute telemetry", text: "The data centre proof processed 420,000 evidence rows across 5,000 assets.", bullets: ["84-day baseline"]},
-      {title: "Fleet verification", text: "The enterprise fleet proof evaluated allocation and usage across three billing cycles.", bullets: ["1,000-service and 5,000-service controlled proofs"]},
-      {title: "Runtime AI guardrails", text: "Rogue Fleet and No Means No tested whether governed execution respects authority.", bullets: ["Controlled test results and supporting reports"]}
+      {title: "Recover value", text: "Govern the work needed to identify avoidable costs and authorise corrective action. Verify realised savings against subsequent evidence rather than relying on estimates.", bullets: ["Identify recovery opportunities", "Measure actual results"]},
+      {title: "Retain control", text: "Current delegated authority is checked before each governed action. Outstanding obligations remain visible across interruptions.", bullets: ["Bounded execution authority", "Organisational continuity"]},
+      {title: "Verify the outcome", text: "Connect decisions, execution records and observed results. Controlled tests demonstrate these mechanisms within the tested execution paths.", bullets: ["Durable execution receipts", "Evidence for review and audit"]}
     ]
   },
   core: {
